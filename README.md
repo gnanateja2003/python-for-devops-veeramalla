@@ -1,4 +1,4 @@
-**Python** **Zero to Hero for DevOps Engineers**
+**Python** **Zero to Hero for DevOps
 
 
 
